@@ -1,4 +1,4 @@
-# 🚀 你好，我是 Yopo !
+<img width="344" height="31" alt="image" src="https://github.com/user-attachments/assets/4f6b5947-ef42-4600-9a9d-ecaee11269cb" /># 🚀 你好，我是 Yopo !
 > 一名热爱 Web 开发与容器化技术的探索者。
 
 ---
@@ -28,5 +28,5 @@
 </p>
 
 ### 🔗 传送门
-- 🌐 [我的个人主页 (yopo.edu.kg)](https://yopo.edu.kg)
-- ✉️ [联系我](mailto:3501168429@qq.com)
+- 🌐 [我的个人主页 (yopoo.888431.xyz)](https://yopoo.888431.xyz/)
+- ✉️ [联系我](mailto:z.daisy-cn@foxmail.com)
